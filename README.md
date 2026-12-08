@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jandhyambhuvan/LeetCode-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2256-minimum-average-difference](https://github.com/jandhyambhuvan/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
 ## Math
 |  |
 | ------- |
@@ -35,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/jandhyambhuvan/LeetCode-Problems/tree/master/1015-smallest-integer-divisible-by-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/jandhyambhuvan/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
